@@ -67,6 +67,6 @@ final class NaturalResourcesMonitoring extends Modules\Component\ImetModule_Eval
         $record = self::dropIfPredefinedValueObsolete($record, 'Aspect', 'Monitorização de terrenos (cobretura do solo, uso e ocupacão)');
         $record = self::dropIfPredefinedValueObsolete($record, 'Aspect', 'Monitoreo de la cobertura del suelo  - uso del suelo - tenencia del territorio');
 
-        return $record ?? [];
+        return $record;
     }
 }
