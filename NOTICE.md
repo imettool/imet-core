@@ -1,6 +1,6 @@
 imet-core
 
-version: 3.11.3
+version: 3.11.4
 
 Copyright (C) 2025 European Union
 
