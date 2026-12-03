@@ -1,5 +1,8 @@
 <?php
-/** @var array $definitions */
+use ImetCore\Models\Imet\Components\Modules\ImetModule;
+/** @var ImetModule $module */
+
+$definitions = $module->getDefinitions();
 
 ?>
 
