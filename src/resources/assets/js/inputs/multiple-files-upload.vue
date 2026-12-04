@@ -126,18 +126,16 @@ function processing(file) {
 
 function uploadedSuccessfully(file, response) {
     files_uploaded.value++;
-    let message = Locale.getLabel('modular-forms::common.upload.uploaded');
-    if (response.length > 1) {
-        let filesDidNotUploaded = 0;
-        response.forEach((r => {
-            if (r.status !== 'error') {
-                filesDidNotUploaded++;
-            }
-        }))
-        const totalFiles = response.length;
-        message += Locale.getLabel('modular-forms::common.upload.not_all_imported').replace("{{filesDidNotUploaded}}", filesDidNotUploaded).replace("{{totalFiles}}", totalFiles);
+    let r = response[0];
+    if(r.status === 'success'){
+        let message = Locale.getLabel('modular-forms::common.upload.uploaded');
+        progressBarConfiguration(file, message, "green");
+    } else if(r.status === 'warning'){
+        let message = Locale.getLabel('modular-forms::common.upload.uploaded');
+        message += '. ' + r.message;
+        progressBarConfiguration(file, message, "#F5B027");
     }
-    progressBarConfiguration(file, message, "green");
+
 }
 
 

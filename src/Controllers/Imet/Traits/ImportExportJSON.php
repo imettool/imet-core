@@ -350,6 +350,22 @@ trait ImportExportJSON
 
             DB::beginTransaction();
 
+            try{
+                ProtectedArea::getByWdpa($json['Imet']['wdpa_id']);
+            } catch (Exception $e) {
+                // WDPA not exist anymore -> force non WDPA protected area
+                $non_wdpa_id = ProtectedAreaNonWdpa::generate_fake_wdpa();
+                $json['NonWdpaProtectedArea'] = [
+                    'id' => $non_wdpa_id,
+                    'wdpa_id' => $non_wdpa_id,
+                    'name' => $json['Imet']['name'],
+                    'country' => $json['Imet']['Country'],
+                    'former_wdpa_id' => $json['Imet']['wdpa_id'],
+                ];
+                $response['status'] = 'warning';
+                $response['message'] = trans('imet-core::common.import_non_existant_wdpa');
+            }
+
             // Non-Wdpa protected area
             if (array_key_exists('NonWdpaProtectedArea', $json)) {
                 $wdpa_id = ProtectedAreaNonWdpa::import($json['NonWdpaProtectedArea']);

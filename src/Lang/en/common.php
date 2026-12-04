@@ -212,6 +212,8 @@ return [
         'dictMaxFilesExceeded' => 'You exceeded the maximum files for upload. Please remove files in order to upload more',
     ],
 
+    'import_non_existant_wdpa' => 'Site ID of this assessment does not exist',
+
     'species' => [
         'species' => 'species|species',
         'common_names' => 'common names',

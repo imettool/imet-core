@@ -213,6 +213,8 @@ return [
         'dictMaxFilesExceeded' => 'Excedeu o máximo de ficheiros para carregamento. Por favor remova os ficheiros para carregar mais',
     ],
 
+    'import_non_existant_wdpa' => 'O ID do local desta avaliação não existe.',
+
     'species' => [
         'species' => 'espécie|espécies',
         'common_names' => 'Nomes comuns',
