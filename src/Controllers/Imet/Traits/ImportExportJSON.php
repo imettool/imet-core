@@ -357,7 +357,7 @@ trait ImportExportJSON
             }
 
             // Import modules
-            [$formID, $modules_imported] = static::import_modules($json, true);
+            [$formID, $modules_imported] = static::import_form($json, true);
 
             DB::commit();
 
@@ -394,7 +394,7 @@ trait ImportExportJSON
      *
      * @throws UnrecognizedVersionException
      */
-    protected static function import_modules(array $json, bool $with_report = true): array
+    protected static function import_form(array $json, bool $with_report = true): array
     {
         $modules_imported = [];
         $imet_version = $json['Imet']['imet_version'] ?? null;
