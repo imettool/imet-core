@@ -39,6 +39,17 @@ use Illuminate\Support\Str;
             </a>
         </div>
 
+        <!-- Language toggle -->
+        <div class="btn-nav-group">
+            @foreach(trans('imet-core::common.languages') as $lang=>$label)
+                <a href="{{ url()->current() }}?lang={{ $lang }}"
+                    @if($lang===strtolower(App::getLocale())) class="btn-nav light" @else class="btn-nav" @endif>
+                    {!! Template::flag($lang, '') !!}
+                </a>
+            @endforeach
+        </div>
+
+
 
     </div>
 
