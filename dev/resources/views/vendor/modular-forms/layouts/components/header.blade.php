@@ -49,8 +49,6 @@ use Illuminate\Support\Str;
             @endforeach
         </div>
 
-
-
     </div>
 
 </div>
