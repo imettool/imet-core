@@ -105,7 +105,7 @@ final class Areas extends Modules\Component\ImetModule
             $area = $areas[0]['AdministrativeArea'];
         }
 
-        return $area === 0 ? null : $area / 100; // ha->km2
+        return $area > 0 ? $area / 100 : null; // ha->km2
     }
 
     /**
