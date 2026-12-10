@@ -212,6 +212,13 @@ return [
         'dictMaxFilesExceeded' => 'You exceeded the maximum files for upload. Please remove files in order to upload more',
     ],
 
+    'non_existant_wdpa' => [
+        'error_message' => 'Site ID of this assessment does not exist',
+        'wdpa_not_exist_anymore' => 'The site ID (:site_id) assigned during the assessment does not exist anymore.',
+        'assing_new_id' => 'Assign new Site ID',
+        'select_new_id' => 'Please select a new Site ID to assign to the assessment.',
+    ],
+
     'species' => [
         'species' => 'species|species',
         'common_names' => 'common names',

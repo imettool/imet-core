@@ -12,7 +12,7 @@ $modal_id = 'imet_merge_' . $source->FormID . '_to_' . $destination->FormID . '_
 <dialog-box>
 
     <!-- anchor -->
-    <template slot="dialog-anchor">
+    <template v-slot:dialog-anchor>
         <button type="button" class="btn-nav small yellow">
             {!! \ModularForms\Helpers\Template::icon('arrow-alt-circle-left', 'white', '', 'fa-flip-vertical') !!}
             @uclang('modular-forms::common.apply')
@@ -21,7 +21,7 @@ $modal_id = 'imet_merge_' . $source->FormID . '_to_' . $destination->FormID . '_
     </template>
 
     <!-- dialog -->
-    <template slot="dialog-content">
+    <template v-slot:dialog-content>
         <div class="with_header_and_footer">
 
             <!-- dialog body -->

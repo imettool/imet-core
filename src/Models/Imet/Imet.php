@@ -170,6 +170,7 @@ abstract class Imet extends Form
 
                 // Non WDPA
                 if (ProtectedAreaNonWdpa::isNonWdpa($item->wdpa_id)) {
+                    $item->former_wdpa_id = ProtectedAreaNonWdpa::find($item->wdpa_id)->former_wdpa_id;
                     $item->wdpa_id = null;
                 }
 

@@ -170,6 +170,13 @@ if ($controller === Controllers\Imet\ImetOecm\Controller::class) {
                        'version' => $item->version
                 ])
 
+                <br>
+
+                {{-- Non existant WDPA ID --}}
+                @if($item->former_wdpa_id!==null)
+                    @include('imet-core::components.re-assign-id', ['item' => $item])
+                @endif
+
             </td>
         </tr>
     @endforeach
