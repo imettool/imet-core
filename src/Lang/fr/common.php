@@ -212,6 +212,13 @@ return [
         'dictMaxFilesExceeded' => 'Vous avez dépassé le nombre maximum de fichiers pour le téléchargement. Veuillez supprimer des fichiers afin d\'en télécharger d\'autres',
     ],
 
+    'non_existant_wdpa' => [
+        'error_message' => 'Le code du site de cette évaluation n\'existe pas',
+        'wdpa_not_exist_anymore' => 'Le code du site (:site_id) attribué lors de l\'évaluation n\'existe plus.',
+        'assing_new_id' => 'Attribuer un nouveau code de site',
+        'select_new_id' => 'Veuillez sélectionner un nouveau code de site à attribuer à l\'évaluation.',
+    ],
+
     'species' => [
         'species' => 'espèce|espèces',
         'common_names' => 'Noms communs',
