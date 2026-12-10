@@ -42,6 +42,7 @@ Route::middleware([SetLocale::class, 'web'])->group(function (): void {
         Route::post('import', [ImetV2\Controller::class, 'import'])->name(Imet\Controller::ROUTE_PREFIX.'import');
         Route::post('ajax/upload', [ImetV2\Controller::class, 'upload'])->name(Imet\Controller::ROUTE_PREFIX.'upload_json');
         Route::match(['get', 'post'], '/', [ImetV2\Controller::class, 'index'])->name(Imet\Controller::ROUTE_PREFIX.'index');
+        Route::get('refresh_site_id/{item}/{new_site_id}', [ImetV2\Controller::class, 'refresh_site_id'])->name('refresh_site_id');
 
         // #### IMET Version 1 ####
         Route::group(['prefix' => 'v1'], function (): void {

@@ -212,8 +212,6 @@ return [
         'dictMaxFilesExceeded' => 'Vous avez dépassé le nombre maximum de fichiers pour le téléchargement. Veuillez supprimer des fichiers afin d\'en télécharger d\'autres',
     ],
 
-    'import_non_existant_wdpa' => 'L\'identifiant de site de cette évaluation n\'existe pas.',
-
     'species' => [
         'species' => 'espèce|espèces',
         'common_names' => 'Noms communs',

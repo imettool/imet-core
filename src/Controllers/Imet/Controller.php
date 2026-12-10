@@ -25,6 +25,8 @@ use ImetCore\Controllers\Imet\Traits\ImportExportJSON;
 use ImetCore\Controllers\Imet\Traits\Merge;
 use ImetCore\Controllers\Imet\Traits\Pame;
 use ImetCore\Models\Imet\Imet;
+use ImetCore\Models\ProtectedArea;
+use ImetCore\Models\ProtectedAreaNonWdpa;
 use Throwable;
 
 use function view;
@@ -108,6 +110,21 @@ abstract class Controller extends __Controller
         $form = new static::$form_class;
         $form = $form->find($item);
         $form->delete();
+
+        return to_route(static::ROUTE_PREFIX.'index');
+    }
+
+    public function refresh_site_id($item, $new_site_id): RedirectResponse
+    {
+        $this->authorize('update', (static::$form_class)::find($item));
+
+        $newSite = ProtectedArea::getByWdpa($new_site_id);
+
+        $item = (static::$form_class)::find($item);
+
+        $item->name = $newSite->name;
+        $item->wdpa_id = $new_site_id;
+        $item->save();
 
         return to_route(static::ROUTE_PREFIX.'index');
     }

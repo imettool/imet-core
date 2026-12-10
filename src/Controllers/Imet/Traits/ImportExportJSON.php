@@ -363,7 +363,7 @@ trait ImportExportJSON
                     'former_wdpa_id' => $json['Imet']['wdpa_id'],
                 ];
                 $response['status'] = 'warning';
-                $response['message'] = trans('imet-core::common.import_non_existant_wdpa');
+                $response['message'] = trans('imet-core::common.non_existant_wdpa.error_message');
             }
 
             // Non-Wdpa protected area
