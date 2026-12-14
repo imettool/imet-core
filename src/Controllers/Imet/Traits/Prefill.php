@@ -70,7 +70,7 @@ trait Prefill
 
         try {
 
-            [$formID, $_] = static::import_modules($json, false);
+            [$formID, $_] = static::import_form($json, false);
             DB::commit();
 
             Session::flash('message', trans('modular-forms::common.saved_successfully'));

@@ -12,6 +12,7 @@ import FormList from "@modular-forms/js/apps/FormList.js";
 
 import ImetEncodersResponsibles from "../templates/imet_encoders_responsibles.vue";
 import ImetRadar from "../templates/imet_radar.vue";
+import ReAssignIdDialog from "../templates/re-assign-id.vue";
 
 export default class FormListImet extends FormList {
 
@@ -22,7 +23,7 @@ export default class FormListImet extends FormList {
             // Register components
             .component('ImetEncodersResponsibles', ImetEncodersResponsibles)
             .component('imet_radar', ImetRadar)
-
+            .component('ReAssignIdDialog', ReAssignIdDialog)
         ;
     }
 

@@ -213,6 +213,13 @@ return [
         'dictMaxFilesExceeded' => 'Excedeu o máximo de ficheiros para carregamento. Por favor remova os ficheiros para carregar mais',
     ],
 
+    'non_existant_wdpa' => [
+        'error_message' => 'O ID do sítio desta avaliação não existe',
+        'wdpa_not_exist_anymore' => 'O ID do sítio (:site_id) atribuído durante a avaliação já não existe.',
+        'assing_new_id' => 'Atribuir novo ID do sítio',
+        'select_new_id' => 'Por favor selecione um novo ID do sítio para atribuir à avaliação.',
+    ],
+
     'species' => [
         'species' => 'espécie|espécies',
         'common_names' => 'Nomes comuns',

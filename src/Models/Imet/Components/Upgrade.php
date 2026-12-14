@@ -24,7 +24,7 @@ trait Upgrade
     public static function upgradeModuleRecords(array $records, $imet_version = null): array
     {
         foreach ($records as $i => $record) {
-            $records[$i] = static::upgradeModule($record, $imet_version);
+            $records[$i] = static::upgradeModule($record ?? [], $imet_version);
         }
 
         return $records;
@@ -97,10 +97,10 @@ trait Upgrade
     /**
      * Drop a record if predefined value had been removed
      */
-    protected static function dropIfPredefinedValueObsolete(?array $record, $field, $old_value): ?array
+    protected static function dropIfPredefinedValueObsolete(?array $record, $field, $old_value): array
     {
         return $record !== null && $record[$field] === $old_value
-            ? null
+            ? []
             : $record;
     }
 

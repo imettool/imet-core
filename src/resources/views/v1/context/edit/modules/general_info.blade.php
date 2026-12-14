@@ -24,3 +24,9 @@ if ($pa !== null) {
 ?>
 
 @include('modular-forms::module.edit.type.simple', ['definitions' => $definitions])
+
+<x-modular-forms::module.components.script
+    :module="$module"
+    :controller="$controller"
+    :mode="$mode"
+></x-modular-forms::module.components.script>

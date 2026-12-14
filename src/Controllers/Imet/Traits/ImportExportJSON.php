@@ -350,6 +350,22 @@ trait ImportExportJSON
 
             DB::beginTransaction();
 
+            try{
+                ProtectedArea::getByWdpa($json['Imet']['wdpa_id']);
+            } catch (Exception $e) {
+                // WDPA not exist anymore -> force non WDPA protected area
+                $non_wdpa_id = ProtectedAreaNonWdpa::generate_fake_wdpa();
+                $json['NonWdpaProtectedArea'] = [
+                    'id' => $non_wdpa_id,
+                    'wdpa_id' => $non_wdpa_id,
+                    'name' => $json['Imet']['name'],
+                    'country' => $json['Imet']['Country'],
+                    'former_wdpa_id' => $json['Imet']['wdpa_id'],
+                ];
+                $response['status'] = 'warning';
+                $response['message'] = trans('imet-core::common.non_existant_wdpa.error_message');
+            }
+
             // Non-Wdpa protected area
             if (array_key_exists('NonWdpaProtectedArea', $json)) {
                 $wdpa_id = ProtectedAreaNonWdpa::import($json['NonWdpaProtectedArea']);
@@ -357,7 +373,7 @@ trait ImportExportJSON
             }
 
             // Import modules
-            [$formID, $modules_imported] = static::import_modules($json, true);
+            [$formID, $modules_imported] = static::import_form($json, true);
 
             DB::commit();
 
@@ -394,7 +410,7 @@ trait ImportExportJSON
      *
      * @throws UnrecognizedVersionException
      */
-    protected static function import_modules(array $json, bool $with_report = true): array
+    protected static function import_form(array $json, bool $with_report = true): array
     {
         $modules_imported = [];
         $imet_version = $json['Imet']['imet_version'] ?? null;
