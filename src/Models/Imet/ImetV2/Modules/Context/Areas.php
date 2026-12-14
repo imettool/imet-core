@@ -17,6 +17,7 @@ use ImetCore\Helpers\Template;
 use ImetCore\Models\Imet\ImetV2\Imet;
 use ImetCore\Models\Imet\ImetV2\Modules;
 use ImetCore\Models\ProtectedArea;
+use ImetCore\Models\ProtectedAreaNonWdpa;
 use ImetCore\Models\User\Role;
 use ModularForms\Enums\ModuleTypes;
 
@@ -143,7 +144,7 @@ final class Areas extends Modules\Component\ImetModule
 
         if ($records['records'][0] === $records['empty_record']) {
             $wdpa = Imet::query()->find($form_id);
-            if (! $wdpa || ! $wdpa->wdpa_id) {
+            if (! $wdpa || ! $wdpa->wdpa_id  || ProtectedAreaNonWdpa::isNonWdpa($wdpa->wdpa_id)) {
                 return $records;
             }
 
