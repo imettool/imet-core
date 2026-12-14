@@ -83,7 +83,7 @@ class FormSeeder extends BaseFormSeeder
             'name' => $this->protectedArea->name,
             'UpdateDate' => now()->toDateTimeString(),
             'UpdateBy' => 0,
-        ]);
+        ], (new $form_class)->getKeyName());
     }
 
     /**
