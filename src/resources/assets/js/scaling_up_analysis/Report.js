@@ -8,7 +8,7 @@
  * If not, see <https://joinup.ec.europa.eu/collection/eupl/eupl-text-eupl-12 >.
  */
 
-import {createApp, ref, provide} from "vue";
+import {createApp, ref, provide, onMounted} from "vue";
 import generalInfo from './components/sections/general-info.vue';
 import managementContext from './components/management-context/management-context.vue';
 import imetBarChart from '../templates/imet_bar_chart.vue';
