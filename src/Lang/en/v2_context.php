@@ -692,7 +692,7 @@ return [
             'EcosystemType' => 'Type of habitat',
             'EcosystemDescription' => 'Detailed description of the habitat',
             'EstimatedStatus' => 'Estimated status',
-            'DesiredConservationStatus' => 'Description of the optimum status',
+            'DescriptionOptimalStatus' => 'Description of the optimum status',
             'Trend' => 'Trend',
             'Reliability' => 'Reliability of information',
             'Sectors' => 'Sectors',

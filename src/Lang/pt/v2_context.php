@@ -694,7 +694,7 @@ return [
             'EcosystemType' => 'Tipo de habitat',
             'EcosystemDescription' => 'Descrição detalhada do habitat',
             'EstimatedStatus' => 'Estado estimado',
-            'DesiredConservationStatus' => 'Descrição do estado ideal',
+            'DescriptionOptimalStatus' => 'Descrição do estado ideal',
             'Trend' => 'Tendencias',
             'Reliability' => 'Fiabilidade da informação',
             'Sectors' => 'sectores',
