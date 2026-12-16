@@ -699,7 +699,7 @@ return [
             'EcosystemType' => 'Type d\'habitat',
             'EcosystemDescription' => 'Description détaillée de l’habitat',
             'EstimatedStatus' => 'Statut estimé',
-            'DesiredConservationStatus' => 'Description de l\'état optimal',
+            'DescriptionOptimalStatus' => 'Description de l\'état optimal',
             'Trend' => 'Tendance',
             'Reliability' => 'Fiabilité',
             'Sectors' => 'Secteurs',

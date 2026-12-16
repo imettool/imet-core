@@ -39,7 +39,7 @@ final class Habitats extends Modules\Component\ImetModule
             ['name' => 'EcosystemType',             'type' => 'suggestion-ImetV2_Habitats',   'label' => trans('imet-core::v2_context.Habitats.fields.EcosystemType')],
             ['name' => 'EcosystemDescription',      'type' => 'text-area',   'label' => trans('imet-core::v2_context.Habitats.fields.EcosystemDescription')],
             ['name' => 'EstimatedStatus',           'type' => 'dropdown-ImetV2_EstimatedStatus',   'label' => trans('imet-core::v2_context.Habitats.fields.EstimatedStatus')],
-            ['name' => 'DesiredConservationStatus', 'type' => 'text-area',   'label' => trans('imet-core::v2_context.Habitats.fields.DesiredConservationStatus')],
+            ['name' => 'DescriptionOptimalStatus',  'type' => 'text-area',   'label' => trans('imet-core::v2_context.Habitats.fields.DescriptionOptimalStatus')],
             ['name' => 'Sectors',                   'type' => 'text-area',   'label' => trans('imet-core::v2_context.Habitats.fields.Sectors')],
             ['name' => 'Comments',                  'type' => 'text-area',   'label' => trans('imet-core::v2_context.Habitats.fields.Comments')],
         ];
@@ -79,8 +79,10 @@ final class Habitats extends Modules\Component\ImetModule
         $record = self::dropField($record, 'TerrestrialOrMarine');
         $record = self::renameField($record, 'Value', 'EcosystemDescription');
         $record = self::dropField($record, 'Area');
+        $record = self::addField($record, 'EstimatedStatus');
 
-        return self::addField($record, 'EstimatedStatus');
+        // ####  > v3.12.1 (DesiredConservationStatus kept only for ImetV1)  ####
+        return self::renameField($record, 'DesiredConservationStatus', 'DescriptionOptimalStatus');
     }
 
     /**
