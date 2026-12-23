@@ -52,3 +52,18 @@ test('the v2 governance import keeps the texts of the predefined lists and drops
         ->and($record['PartnershipsType2'])->toBeNull()
         ->and($record['PartnershipsType3'])->toBeNull();
 });
+
+test('the v2 governance import checks the values of a JSON array one by one', function (string $imported, ?string $expected): void {
+    $record = Governance::upgradeModule([
+        'InstitutionType' => $imported,
+        'PartnershipsType1' => null,
+        'PartnershipsType2' => null,
+        'PartnershipsType3' => null,
+    ]);
+
+    expect($record['InstitutionType'])->toBe($expected);
+})->with([
+    'all in the list' => ['["Academic","NGO / ASBL"]', '["Academic","NGO / ASBL"]'],
+    'some not in the list' => ['["Not in the list","Academic"]', '["Academic"]'],
+    'not an array' => ['1', null],
+]);

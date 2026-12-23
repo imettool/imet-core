@@ -111,20 +111,18 @@ trait Upgrade
      */
     protected static function dropIfValueNotInPredefinedList($value, string $list_key): ?string
     {
-        // if value is a JSON string, decode it and check each value
-        if (json_encode(json_decode((string) $value)) === $value) {
-            $value = '["Community-based conservation (CBC)","CBM (Community-based management (CBM)","CBA (Conservation Based Area)", "wieugfviweub (bla)"]';
-            $values = json_decode($value, true);
-            foreach ($values as $idx => $v) {
-                if (! in_array($v, array_keys(SelectionList::getList('ImetV2_'.$list_key)))) {
-                    unset($values[$idx]);
-                }
-            }
+        $allowed_values = array_keys(SelectionList::getList('ImetV2_'.$list_key));
 
-            return json_encode($values);
+        // if value is a JSON array, check each value
+        $values = json_decode((string) $value, true);
+        if (is_array($values)) {
+            return json_encode(
+                array_values(array_intersect($values, $allowed_values)),
+                JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES
+            );
         }
 
-        return in_array($value, array_keys(SelectionList::getList('ImetV2_'.$list_key)))
+        return in_array($value, $allowed_values)
             ? $value
             : null;
     }
