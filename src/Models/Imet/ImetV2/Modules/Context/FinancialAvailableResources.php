@@ -83,9 +83,9 @@ final class FinancialAvailableResources extends Modules\Component\ImetModule
     public static function copyCurrencyFromCTX213(array $data): array
     {
         if (filled($data['FinancialResources'])) {
-            $currency = $data['FinancialResources'][0]['Currency'];
+            $currency = $data['FinancialResources'][0]['Currency'] ?? null;
             if ($currency !== null) {
-                foreach ($data[self::getShortClassName()] as $i => $record) {
+                foreach (array_keys($data[self::getShortClassName()] ?? []) as $i) {
                     $data[self::getShortClassName()][$i]['Currency'] = $currency;
                 }
             }

@@ -17,6 +17,7 @@ return [
         'en' => 'Anglais',
         'sp' => 'Espagnol',
         'pt' => 'Portugais',
+        'it' => 'Italien',
     ],
 
     'ShortOrLongTerm' => [

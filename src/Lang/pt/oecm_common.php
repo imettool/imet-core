@@ -13,6 +13,7 @@
 return [
     'oecm' => 'Outras medidas eficazes de conservação baseadas em áreas',
     'oecm_short' => 'IMET área conservada',
+    'synthetic_indicator' => 'Indicador sintético',
     'steps' => [
         'general_info' => 'Informações gerais sobre a área conservada',
         'areas' => 'Áreas',

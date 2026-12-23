@@ -23,6 +23,8 @@ use ModularForms\Helpers\Locale;
  * @property string $name_fr
  * @property string $name_en
  * @property string $name_sp
+ * @property string $name_pt
+ * @property string $name_it
  */
 class Currency extends BaseModel
 {

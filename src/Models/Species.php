@@ -194,6 +194,8 @@ class Species extends BaseModel
             $mapped_languages = ['por', 'eng'];
         } elseif ($locale === 'fr') {
             $mapped_languages = ['fra', 'eng'];
+        } elseif ($locale === 'it') {
+            $mapped_languages = ['ita', 'eng'];
         }
 
         $vernacular_names = [];

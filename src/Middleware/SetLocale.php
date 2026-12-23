@@ -28,7 +28,7 @@ class SetLocale
     public function handle(Request $request, Closure $next): Response
     {
         // If locale is toggled in the request, set it in session
-        if ($request->has('lang') && in_array($request->input('lang'), ['fr', 'en', 'sp', 'pt'])) {
+        if ($request->has('lang') && in_array($request->input('lang'), ['fr', 'en', 'sp', 'pt', 'it'])) {
             Session::put('locale', $request->input('lang'));
         }
 

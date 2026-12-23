@@ -149,6 +149,8 @@
             mapped_languages = ['por', 'eng'];
         } else if(locale === 'fr'){
             mapped_languages = ['fra', 'eng'];
+        } else if(locale === 'it'){
+            mapped_languages = ['ita', 'eng'];
         }
         let names = [];
         mapped_languages.forEach(function(language){

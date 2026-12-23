@@ -21,7 +21,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        $fields = ['iso', 'name_fr', 'name_en', 'name_sp', 'name_pt'];
+        $fields = ['iso', 'name_en', 'name_fr', 'name_sp', 'name_pt'];
         $records = [
             ['ADP', 'Andorran Peseta', 'peseta andorrane', 'peseta andorrana', 'Peseta de Andorra'],
             ['AED', 'United Arab Emirates Dirham', 'dirham des Émirats arabes unis', 'dírham de los Emiratos Árabes Unidos', 'Dirrã dos Emirados Árabes Unidos'],
