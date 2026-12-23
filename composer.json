@@ -17,7 +17,7 @@
         "php": ">=8.4",
         "ext-json": "*",
         "ext-zip": "*",
-        "akp/modular-forms": "^4.5.3"
+        "akp/modular-forms": "^4.5.4"
     },
     "require-dev": {
         "orchestra/testbench": "^11.0"

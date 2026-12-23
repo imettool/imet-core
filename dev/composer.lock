@@ -9,16 +9,16 @@
     "packages-dev": [
         {
             "name": "akp/modular-forms",
-            "version": "4.5.3",
+            "version": "4.5.4",
             "source": {
                 "type": "git",
                 "url": "https://code.europa.eu/akp/modular-forms.git",
-                "reference": "130fadf63fb1c45dab3469e55b6b2c4b2048a673"
+                "reference": "00bc91d5c8be5d39c5021540ca658580b148c9bb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://code.europa.eu/api/v4/projects/akp%2Fmodular-forms/repository/archive.zip?sha=130fadf63fb1c45dab3469e55b6b2c4b2048a673",
-                "reference": "130fadf63fb1c45dab3469e55b6b2c4b2048a673",
+                "url": "https://code.europa.eu/api/v4/projects/akp%2Fmodular-forms/repository/archive.zip?sha=00bc91d5c8be5d39c5021540ca658580b148c9bb",
+                "reference": "00bc91d5c8be5d39c5021540ca658580b148c9bb",
                 "shasum": ""
             },
             "require": {
@@ -98,9 +98,9 @@
             ],
             "description": "A package to build modular data collection forms",
             "support": {
-                "source": "https://code.europa.eu/akp/modular-forms/-/tree/v4.5.3"
+                "source": "https://code.europa.eu/akp/modular-forms/-/tree/v4.5.4"
             },
-            "time": "2026-12-23T09:47:24+00:00"
+            "time": "2026-12-23T10:27:37+00:00"
         },
         {
             "name": "amphp/amp",
@@ -3438,10 +3438,10 @@
             "dist": {
                 "type": "path",
                 "url": "./package/imet-core",
-                "reference": "c6639cffc07541999be723ae5169af502f1926b3"
+                "reference": "7d6c14956bd277d424385f77535d8697363c520a"
             },
             "require": {
-                "akp/modular-forms": "^4.5.3",
+                "akp/modular-forms": "^4.5.4",
                 "ext-json": "*",
                 "ext-zip": "*",
                 "php": ">=8.4"
