@@ -55,8 +55,13 @@ class FormSeeder extends BaseFormSeeder
      */
     public function run(string $version, ?int $num = self::NUM_FORMS): void
     {
+        $languages = ['en', 'fr', 'sp', 'pt'];
+        if ($version !== Imet\Imet::IMET_V1) {
+            $languages[] = 'it';    // v1 is not translated into Italian
+        }
+
         for ($i = 1; $i <= $num; $i++) {
-            $this->language = collect(['en', 'fr', 'sp', 'pt'])->random();
+            $this->language = collect($languages)->random();
             $this->protectedArea = ProtectedArea::query()->inRandomOrder()->first();
             App::setLocale($this->language);
             if (array_key_exists($version, self::FORM_CLASSES)) {

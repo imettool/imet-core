@@ -51,6 +51,7 @@ return [
         'en' => 'Inglés',
         'sp' => 'Español',
         'pt' => 'Portugués',
+        'it' => 'Italiano',
     ],
     'switch_language' => 'Cambiar el idioma actual a',
 

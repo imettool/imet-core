@@ -19,6 +19,7 @@ return [
         'en' => 'Inglese',
         'sp' => 'Spagnolo',
         'pt' => 'Portoghese',
+        'it' => 'Italiano',
     ],
 
     'NonWdpaPaDef' => [
