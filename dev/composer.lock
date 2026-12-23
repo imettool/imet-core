@@ -9,16 +9,16 @@
     "packages-dev": [
         {
             "name": "akp/modular-forms",
-            "version": "4.5.4",
+            "version": "4.5.5",
             "source": {
                 "type": "git",
                 "url": "https://code.europa.eu/akp/modular-forms.git",
-                "reference": "00bc91d5c8be5d39c5021540ca658580b148c9bb"
+                "reference": "a48b44c9a257c91980db19573489cdbb98863825"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://code.europa.eu/api/v4/projects/akp%2Fmodular-forms/repository/archive.zip?sha=00bc91d5c8be5d39c5021540ca658580b148c9bb",
-                "reference": "00bc91d5c8be5d39c5021540ca658580b148c9bb",
+                "url": "https://code.europa.eu/api/v4/projects/akp%2Fmodular-forms/repository/archive.zip?sha=a48b44c9a257c91980db19573489cdbb98863825",
+                "reference": "a48b44c9a257c91980db19573489cdbb98863825",
                 "shasum": ""
             },
             "require": {
@@ -98,9 +98,9 @@
             ],
             "description": "A package to build modular data collection forms",
             "support": {
-                "source": "https://code.europa.eu/akp/modular-forms/-/tree/v4.5.4"
+                "source": "https://code.europa.eu/akp/modular-forms/-/tree/v4.5.5"
             },
-            "time": "2026-12-23T10:27:37+00:00"
+            "time": "2026-12-23T13:46:17+00:00"
         },
         {
             "name": "amphp/amp",
@@ -3434,14 +3434,14 @@
         },
         {
             "name": "imettool/imet-core",
-            "version": "3.13.0",
+            "version": "3.13.1",
             "dist": {
                 "type": "path",
                 "url": "./package/imet-core",
-                "reference": "7d6c14956bd277d424385f77535d8697363c520a"
+                "reference": "359aba8768cebab0631c28f7107f4a62c0dcaf37"
             },
             "require": {
-                "akp/modular-forms": "^4.5.4",
+                "akp/modular-forms": "^4.5.5",
                 "ext-json": "*",
                 "ext-zip": "*",
                 "php": ">=8.4"
