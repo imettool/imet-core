@@ -22,7 +22,7 @@ use Override;
 class SelectionList extends ModularFormsSelectionList
 {
     #[Override]
-    public static function getList(string $type): array
+    protected static function defineList(string $type): array
     {
         $type = static::getListType($type);
 
@@ -72,6 +72,6 @@ class SelectionList extends ModularFormsSelectionList
 
         }
 
-        return parent::getList($type);
+        return parent::defineList($type);
     }
 }
