@@ -15,6 +15,8 @@ return [
     'oecm' => 'Other Effective Area-Based Conservation Measures',
     'oecm_short' => 'IMET conserved area',
 
+    'synthetic_indicator' => 'Synthetic Indicator',
+
     'steps' => [
         'general_info' => 'General Information about the conserved area',
         'areas' => 'Areas',

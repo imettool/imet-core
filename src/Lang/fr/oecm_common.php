@@ -15,6 +15,8 @@ return [
     'oecm' => 'Autres mesures de conservation efficaces par zone',
     'oecm_short' => 'IMET espace conservé',
 
+    'synthetic_indicator' => 'Indicateur synthétique',
+
     'steps' => [
         'general_info' => 'Informations générales sur l’espace conservé',
         'areas' => 'Areas',
